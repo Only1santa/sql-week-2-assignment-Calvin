@@ -16,4 +16,4 @@
 - Section F: CASE WHEN
 
 ## Article link
-
+https://dev.to/santadev/from-empty-schema-to-report-card-building-a-school-database-with-sql-5gbb
